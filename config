@@ -1,0 +1,57 @@
+# https://ghostty.org/docs/config/reference
+# ghostty +show-config --default --docs
+
+# https://ghostty.org/docs/config/keybind
+# ghostty +list-keybinds --default
+
+# Theme
+# ghostty +list-themes
+# theme = dark:Atom One Dark,light:Atom One Light
+# theme = dark:Xcode Dark,light:Xcode Light
+theme = Xcode Dark
+
+# Font
+font-size = 12
+font-thicken = true
+font-thicken-strength = 90
+adjust-cell-height = 10%
+
+# Cursor
+shell-integration-features = no-cursor
+cursor-style = block
+
+# Background
+background-opacity = 0.96
+background-blur = 10
+
+# Window
+window-theme = system
+window-width = 110
+window-height = 24
+window-padding-x = 12
+window-padding-y = 12
+window-save-state = always
+
+# Splits
+# New split (right)     cmd+d
+# New split (down)      cmd+shift+d
+# Focus split           cmd+opt+up/down/left/right
+# Toggle split zoom     cmd+shift+enter
+# Close split           cmd+w
+unfocused-split-opacity = 0.35
+
+# Mouse
+copy-on-select = true
+focus-follows-mouse = true
+mouse-hide-while-typing = true
+
+# macOS
+macos-titlebar-style = native
+macos-titlebar-proxy-icon = hidden
+macos-icon = xray
+
+# Behaviour
+quit-after-last-window-closed = true
+
+# Keybind
+# keybind = global:ctrl+grave_accent=toggle_quick_terminal
